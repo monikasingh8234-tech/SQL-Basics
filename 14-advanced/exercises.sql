@@ -1,0 +1,3 @@
+-- Use CTE to find average age
+-- Use ROW_NUMBER() over students
+-- Create a trigger for logging inserts

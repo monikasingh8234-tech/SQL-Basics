@@ -1,0 +1,3 @@
+# Queries
+
+SELECT, DISTINCT, ORDER BY, LIMIT.

@@ -1,0 +1,8 @@
+ALTER TABLE courses
+ADD COLUMN price DECIMAL(6,2);
+
+ALTER TABLE courses
+MODIFY COLUMN duration INT NOT NULL;
+
+ALTER TABLE courses
+DROP COLUMN price;

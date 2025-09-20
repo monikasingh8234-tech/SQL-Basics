@@ -1,0 +1,4 @@
+-- 1. Add a column 'salary' to 'teachers'
+-- 2. Change 'subject' column to VARCHAR(100) NOT NULL
+-- 3. Drop the 'salary' column
+-- 4. Drop the 'teachers' table

@@ -1,0 +1,1 @@
+SELECT name FROM students WHERE grade='A' UNION SELECT name FROM students WHERE grade='B';

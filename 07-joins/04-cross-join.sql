@@ -1,0 +1,1 @@
+SELECT a.name, b.name FROM students a CROSS JOIN students b;

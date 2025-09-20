@@ -1,0 +1,4 @@
+-- Count students
+-- Average age
+-- Max/Min age
+-- Count per grade

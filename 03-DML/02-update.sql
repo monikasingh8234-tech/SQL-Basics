@@ -1,0 +1,1 @@
+UPDATE students SET grade = 'B' WHERE name = 'Riya';

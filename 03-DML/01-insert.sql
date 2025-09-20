@@ -1,0 +1,1 @@
+INSERT INTO students (name, age, grade) VALUES ('Riya', 21, 'A');

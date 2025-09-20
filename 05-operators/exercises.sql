@@ -1,0 +1,3 @@
+-- Students age > 22 AND grade = 'A'
+-- Students name starts with 'R'
+-- Students grade IS NOT NULL

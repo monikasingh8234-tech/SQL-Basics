@@ -1,0 +1,3 @@
+-- Insert 5 students
+-- Update grade of 'Riya'
+-- Delete students with age < 20

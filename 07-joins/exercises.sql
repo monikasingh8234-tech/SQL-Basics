@@ -1,0 +1,4 @@
+-- Create enrollments table
+-- INNER JOIN students with courses
+-- LEFT JOIN all students with courses
+-- CROSS JOIN all students with all courses

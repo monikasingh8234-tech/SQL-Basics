@@ -1,0 +1,1 @@
+CREATE VIEW student_grades AS SELECT name, grade FROM students;

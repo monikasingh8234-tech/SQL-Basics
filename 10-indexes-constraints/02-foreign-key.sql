@@ -1,0 +1,1 @@
+ALTER TABLE enrollments ADD FOREIGN KEY(student_id) REFERENCES students(student_id);

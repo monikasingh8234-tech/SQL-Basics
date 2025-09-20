@@ -1,0 +1,1 @@
+-- MySQL: use INNER JOIN for INTERSECT

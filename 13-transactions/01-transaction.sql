@@ -1,0 +1,1 @@
+START TRANSACTION; UPDATE students SET grade='A'; COMMIT;

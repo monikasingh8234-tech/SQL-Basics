@@ -1,0 +1,1 @@
+SELECT grade, COUNT(*) FROM students GROUP BY grade HAVING COUNT(*) > 1;

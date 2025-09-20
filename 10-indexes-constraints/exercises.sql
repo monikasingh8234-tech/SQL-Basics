@@ -1,0 +1,2 @@
+-- Add primary key to students
+-- Add foreign key in enrollments

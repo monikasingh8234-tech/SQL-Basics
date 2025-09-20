@@ -1,0 +1,1 @@
+WITH avg_age AS (SELECT AVG(age) AS a FROM students) SELECT * FROM students, avg_age;

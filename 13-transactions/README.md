@@ -1,0 +1,3 @@
+# Transactions
+
+BEGIN, COMMIT, ROLLBACK (ACID).

@@ -1,0 +1,1 @@
+SELECT name, (SELECT COUNT(*) FROM enrollments e WHERE e.student_id=s.student_id) AS courses FROM students s;

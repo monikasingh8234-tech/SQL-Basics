@@ -1,0 +1,4 @@
+-- 1. Create a database named 'bootcamp_test_db'
+-- 2. Create a table 'teachers' (teacher_id, name, subject)
+-- 3. Insert 3 records into 'teachers'
+-- 4. Select all records from 'teachers'

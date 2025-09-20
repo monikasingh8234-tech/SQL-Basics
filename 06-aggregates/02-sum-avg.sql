@@ -1,0 +1,1 @@
+SELECT SUM(age), AVG(age) FROM students;

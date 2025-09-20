@@ -1,0 +1,2 @@
+-- Students older than average age
+-- Names of students enrolled in course_id=1

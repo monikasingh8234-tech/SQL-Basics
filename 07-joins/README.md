@@ -1,0 +1,3 @@
+# Joins
+
+INNER, LEFT, RIGHT, FULL, SELF, CROSS JOIN.

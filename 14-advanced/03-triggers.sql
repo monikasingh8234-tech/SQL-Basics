@@ -1,0 +1,1 @@
+CREATE TRIGGER before_insert_student BEFORE INSERT ON students FOR EACH ROW SET NEW.grade = IFNULL(NEW.grade, 'C');
